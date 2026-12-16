@@ -2,7 +2,7 @@
 
 자동으로 뛰는 선인장을 좌우로 움직여 등대까지 가는 게임입니다. AI 코딩 도구로 만들고 고친 2.5D 점프 예시입니다.
 
-- 바로 하기: https://vibe-game-gallery.yoon2566.workers.dev/game-15
+- 바로 하기: https://yoon2566.github.io/vibe-game-15-jump-map-basics/
 - 조작: A·D 또는 ←→ 이동 / E 신발 장착
 - 살펴볼 점: 조작 하나로 완성하는 단순한 재미
 
